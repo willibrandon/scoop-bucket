@@ -1,16 +1,16 @@
 {
-  "version": "0.2.12",
+  "version": "0.3.0",
   "description": "Native AOT secrets scanner with Gitleaks-compatible and Picket-native modes.",
   "homepage": "https://github.com/willibrandon/picket",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/willibrandon/picket/releases/download/v0.2.12/picket-v0.2.12-win-x64.zip",
-      "hash": "64cd70c7cfecf60f74f3f8f0a29706750809553d4e2148d331e0cba192e78b10"
+      "url": "https://github.com/willibrandon/picket/releases/download/v0.3.0/picket-v0.3.0-win-x64.zip",
+      "hash": "6a250fa7faff868a6cd2b628a16acced865871550a3754765c1763021e617664"
     },
     "arm64": {
-      "url": "https://github.com/willibrandon/picket/releases/download/v0.2.12/picket-v0.2.12-win-arm64.zip",
-      "hash": "19173ee134694c5b9d36b8c32c399fbe43910698dd03e36d3efee1eb20de9d39"
+      "url": "https://github.com/willibrandon/picket/releases/download/v0.3.0/picket-v0.3.0-win-arm64.zip",
+      "hash": "e6ba2bea589c180343bfbfba0654a44601c53dbb7c079eb85d86ca5bd5476f66"
     }
   },
   "bin": [
